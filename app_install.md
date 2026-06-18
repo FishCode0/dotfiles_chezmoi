@@ -110,7 +110,7 @@ fish_add_path /usr/local/go/bin
 
 ### Fish
 
-Zsh可能不好用，开箱即用的fish更适合懒人
+Zsh可能因为种种兼容性问题出现无法使用的情况，开箱即用的fish更适合懒人
 
 ```bash
 git clone https://github.com/fish-shell/fish-shell.git
