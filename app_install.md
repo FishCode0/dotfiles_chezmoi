@@ -78,6 +78,7 @@ sudo tar -C /usr/local -xzf go1.26.3.linux-amd64.tar.gz
 
 ```
 
+
 ### gh
 因为`.gitconfig`里配置了，所以需要用gh登录获得授权
 ```bash
@@ -106,6 +107,136 @@ fish_add_path $GOPATH/bin
 
 fish_add_path /usr/local/go/bin
 ```
+
+### Fish
+
+Zsh可能不好用，开箱即用的fish更适合懒人
+
+```bash
+git clone https://github.com/fish-shell/fish-shell.git
+cd fish-shell
+mkdir build; cd build
+cmake ..
+cmake --build .
+sudo cmake --install .
+```
+
+手册页补全
+
+```bash
+# 先进fish
+fish
+fish_update_completions
+```
+
+搭配下面的starship更佳
+
+设置为默认终端
+
+```bash
+chsh -s $(which fish)
+```
+
+如果报错`chsh：/usr/local/bin/fish 是无效的 shell`
+
+先修改`/etc/shells`
+
+```bash
+echo /usr/local/bin/fish | sudo tee -a /etc/shells
+chsh -s $(which fish)
+```
+
+
+
+#### Fisher
+
+一个极简的fish插件管理器（oh-my-fish是全家桶版框架）
+
+特点：只负责下载和清理
+
+```bash
+curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source && fisher install jorgebucaran/fisher
+```
+
+推荐的插件：
+
++ zoxide
++ atuin
++ fzf.fish
++ done
++ direnv
++ autopair
++ bass
++ tide
+
+##### zoxide
+
+更好的目录跳转，安装参考上文zoxide部分
+
+```bash
+echo "zoxide init fish | source" >> ~/.config/fish/config.fish
+```
+
+##### atuin
+
+历史命令记录，提供同步功能
+
+```bash
+echo "atuin init fish | source" >> ~/.config/fish/config.fish
+```
+
+### fzf.fish
+
+fzf+fish 比官方自带的completion更强
+
+tip：需先安装fzf
+
+```bash
+fisher install PatrickF1/fzf.fish
+```
+
+##### done
+
+长命令执行完后，进行桌面提醒
+
+```bash
+fisher install franciscolourenco/done
+```
+
+##### direnv
+
+```bash
+echo "direnv hook fish | source" >> ~/.config/fish/config.fish
+```
+
+##### autopair
+
+自动补`"`,`[`,`(`之类的
+
+```bash
+fisher install jorgebucaran/autopair.fish
+```
+
+##### bass
+
+用来兼容bash语法
+
+```bash
+fisher install edc/bass
+```
+
+
+
+##### tide
+
+类似p10k一样提供prompt、装了starship可以不装这个
+
+```bash
+fisher install IlanCosman/tide@v6
+```
+
+
+
 ### bat
 https://github.com/sharkdp/bat
 在Debain/Unbntu中使用apt安装，可能会变为`batcat`，所以建议使用cargo安装，其他系统可以直接使用各自的安装器安装
@@ -297,132 +428,6 @@ fc-cache -fv
 fc-list | grep -i monaspace
 ```
 
-### Fish
-
-Zsh可能不好用，开箱即用的fish更适合懒人
-
-```bash
-git clone https://github.com/fish-shell/fish-shell.git
-cd fish-shell
-mkdir build; cd build
-cmake ..
-cmake --build .
-sudo cmake --install .
-```
-
-手册页补全
-
-```bash
-# 先进fish
-fish
-fish_update_completions
-```
-
-搭配下面的starship更佳
-
-设置为默认终端
-
-```bash
-chsh -s $(which fish)
-```
-
-如果报错`chsh：/usr/local/bin/fish 是无效的 shell`
-
-先修改`/etc/shells`
-
-```bash
-echo /usr/local/bin/fish | sudo tee -a /etc/shells
-chsh -s $(which fish)
-```
-
-
-
-#### Fisher
-
-一个极简的fish插件管理器（oh-my-fish是全家桶版框架）
-
-特点：只负责下载和清理
-
-```bash
-curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source && fisher install jorgebucaran/fisher
-```
-
-推荐的插件：
-
-+ zoxide
-+ atuin
-+ fzf.fish
-+ done
-+ direnv
-+ autopair
-+ bass
-+ tide
-
-##### zoxide
-
-更好的目录跳转，安装参考上文zoxide部分
-
-```bash
-echo "zoxide init fish | source" >> ~/.config/fish/config.fish
-```
-
-##### atuin
-
-历史命令记录，提供同步功能
-
-```bash
-echo "atuin init fish | source" >> ~/.config/fish/config.fish
-```
-
-### fzf.fish
-
-fzf+fish 比官方自带的completion更强
-
-tip：需先安装fzf
-
-```bash
-fisher install PatrickF1/fzf.fish
-```
-
-##### done
-
-长命令执行完后，进行桌面提醒
-
-```bash
-fisher install franciscolourenco/done
-```
-
-##### direnv
-
-```bash
-echo "direnv hook fish | source" >> ~/.config/fish/config.fish
-```
-
-##### autopair
-
-自动补`"`,`[`,`(`之类的
-
-```bash
-fisher install jorgebucaran/autopair.fish
-```
-
-##### bass
-
-用来兼容bash语法
-
-```bash
-fisher install edc/bass
-```
-
-
-
-##### tide
-
-类似p10k一样提供prompt、装了starship可以不装这个
-
-```bash
-fisher install IlanCosman/tide@v6
-```
 
 ### starship
 
