@@ -576,7 +576,6 @@ ggshield install --mode local
 ggshield secret scan repo .
 ```
 ### aria2
-aria2
 apt
 ```bash
 sudo apt install aria2
