@@ -575,6 +575,20 @@ ggshield install --mode local
 # 手动扫描本地整个项目
 ggshield secret scan repo .
 ```
+### aria2
+aria2
+apt
+```bash
+sudo apt install aria2
+```
+dnf
+```bash
+sudo dnf install aria2
+```
+使用：
+```bash
+aria2c -x 16 -s 16 url
+```
 
 
 ## 清理
