@@ -56,7 +56,10 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 ### cargo
 ⭐很重要，最好先安装
 ```bash
-curl https://sh.rustup.rs -sSf | sh
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+
+# 指定默认版本
+rustup default stable
 ```
 
 ### jujutsu
