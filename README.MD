@@ -57,7 +57,7 @@ chezmoi init --apply https://github.com/FishCode0/dotfiles_chezmoi.git
 ### 使用同步
 
 ```bash
-chezmoi apply 
+chezmoi apply
 ```
 可能因为有加密文件导致失、缺少文件，使用`--exclude encrypted`跳过加密文件
 ```bash
@@ -113,3 +113,5 @@ chezmoi apply
 ## 更多软件安装
 详见[app_install.md](app_install.md)
 
+## gh登录
+详见[gh-cli.md](doc/gh-cli.md)
