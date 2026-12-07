@@ -34,7 +34,7 @@ abbr  ga 'git add .'
 abbr -a df "duf"
 abbr -a du "ncdu"
 abbr -a help "tldr"
-abbr -a fd "fdfind"
+#abbr -a fd "fdfind"
 abbr -a ff "fdfind"
 abbr -a update "sudo nala update && sudo nala upgrade"
 # abbr -a td "tealdeer"

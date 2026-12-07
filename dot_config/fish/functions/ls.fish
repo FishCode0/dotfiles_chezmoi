@@ -1,3 +1,3 @@
 function ls
-    eza --icons --group  $argv
+    eza --icons --group --sort=type   $argv
 end

@@ -1,3 +1,3 @@
 function l
-eza --group-directories-first --icons --group  $argv
+eza --group-directories-first --icons --group --sort=type  $argv
 end
