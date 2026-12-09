@@ -76,3 +76,7 @@ fi
 
 [[ -f ~/.bash-preexec.sh ]] && source ~/.bash-preexec.sh
 eval "$(atuin init bash)"
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/zc/.local/bin:$PATH"

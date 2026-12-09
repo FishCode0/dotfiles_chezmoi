@@ -43,3 +43,10 @@ abbr -a tr "tldr"
 # ouch
 abbr -a od "ouch decompress"
 abbr -a oc "ouch compress"
+
+
+# Added by Antigravity CLI installer
+set -gx PATH "/home/zc/.local/bin" $PATH
+
+# opencode
+fish_add_path /home/zc/.opencode/bin
