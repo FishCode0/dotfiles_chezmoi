@@ -43,7 +43,7 @@ abbr -a tr "tldr"
 # ouch
 abbr -a od "ouch decompress"
 abbr -a oc "ouch compress"
-
+abbr -a ol "ouch list"
 
 # Added by Antigravity CLI installer
 set -gx PATH "/home/zc/.local/bin" $PATH
