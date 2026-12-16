@@ -76,3 +76,8 @@ source <(COMPLETE=zsh jj)
 
 . "$HOME/.atuin/bin/env"
 eval "$(atuin init zsh)"
+
+{{ if ne .chezmoi.os "windows" }}
+# Added by Antigravity CLI installer
+export PATH="/home/zc/.local/bin:$PATH"
+{{- end }}
