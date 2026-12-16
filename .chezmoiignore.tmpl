@@ -15,7 +15,7 @@ doc/
 Documents/
 scoopfile.json
 
-# Ubuntu 26.04 专用规则
+# Ubuntu 26.04 专用规则,完全忽视zsh和bash部分，因为只使用fish
 {{- if eq (get .chezmoi.osRelease "versionID") "26.04" }}
 .zshrc
 .zsh_history
