@@ -50,7 +50,7 @@ sudo dnf install -y qimgv
 sudo dnf install -y loupe
 ```
 
-某种意义上说，这是我使用体感最好的那个
+某种意义上说，这是我使用体感最好的那个。
 
 
 
@@ -70,7 +70,7 @@ sudo dnf install -y gthumb
 sudo dnf install -y gwenview
 ```
 
-也很全面，👍
+也很全面，👍，不过放大缩小默认快捷键不是滚轮，有些可惜。
 
 
 
